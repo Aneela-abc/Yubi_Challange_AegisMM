@@ -2,8 +2,8 @@
 
 **Candidate Name:** Duddu Lakshmi Aneela  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BIT0415  
-**GitHub Repository Link:** [Add public repository URL]  
-**Target Commit Hash:** [Fill after final commit]
+**GitHub Repository Link:** https://github.com/Aneela-abc/Yubi_Challange_AegisMM?utm_source=chatgpt.com  
+
 
 ## 1. Problem Definition
 Build an automated two-sided quoting agent that seeks spread capture while limiting inventory accumulation and avoiding adverse selection from informed or toxic order flow.
