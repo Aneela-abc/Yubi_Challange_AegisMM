@@ -3,7 +3,7 @@
 **Candidate Name:** Duddu Lakshmi Aneela  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BIT0415  
 **GitHub Repository Link:** https://github.com/Aneela-abc/Yubi_Challange_AegisMM
-**Target Commit Hash**: ** ce62b690acd4fe7209a707939519300f2b045461
+**Target Commit Hash: ** ce62b690acd4fe7209a707939519300f2b045461
 
 
 ## 1. Problem Definition
