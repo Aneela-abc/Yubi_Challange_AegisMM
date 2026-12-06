@@ -2,7 +2,7 @@
 
 **Candidate Name:** Duddu Lakshmi Aneela  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BIT0415  
-**GitHub Repository Link:** https://github.com/Aneela-abc/Yubi_Challange_AegisMM?utm_source=chatgpt.com  
+**GitHub Repository Link:** https://github.com/Aneela-abc/Yubi_Challange_AegisMM
 
 
 ## 1. Problem Definition
